@@ -7,12 +7,12 @@
 namespace audio_plugin {
 AudioPluginAudioProcessor::AudioPluginAudioProcessor()
     : AudioProcessor(BusesProperties()
-#if !JucePlugin_IsMidiEffect
-#if !JucePlugin_IsSynth
+//#if !JucePlugin_IsMidiEffect
+//#if !JucePlugin_IsSynth
                          .withInput("Input", juce::AudioChannelSet::stereo(), true)
-#endif
+//#endif
                          .withOutput("Output", juce::AudioChannelSet::stereo(), true)
-#endif
+//#endif
                          ),
       manPlNotesTotCentsHistory(128), params() {
     setLatencySamples(0);

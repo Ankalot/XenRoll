@@ -2,7 +2,7 @@
 
 ![Screenshot of XenRoll](readme_assets/preview.png)
 
-* XenRoll is a xenharmonic (microtonal) piano roll audio plugin.
+* XenRoll is a xenharmonic (microtonal) piano roll audio plugin (instrument).
 * You can choose the pitch of notes with an accuracy of one cent, and there are 1200 cents in an octave (so it's a 1200 EDO piano roll)!
 * You can bend notes independently in a visible way.
 * This plugin features a unique short-term pitch memory model that shows the tonality, stability, and consonance of notes/keys. It includes two dissonance submodels (with visualization): one based on compactness and the other on partials' beating.

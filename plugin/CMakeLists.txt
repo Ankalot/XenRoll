@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.22)
 
 # Version is needed by JUCE.
-project(XenRoll VERSION 0.4.3)
+project(XenRoll VERSION 0.4.4)
 
 # Adding a directory with the library/application name as a subfolder of the
 # include folder is a good practice. It helps avoid name clashes later on.
@@ -19,7 +19,7 @@ juce_add_plugin(
     COMPANY_NAME
     "Ankalot"
     IS_SYNTH
-    FALSE
+    TRUE
     NEEDS_MIDI_INPUT
     TRUE
     NEEDS_MIDI_OUTPUT
